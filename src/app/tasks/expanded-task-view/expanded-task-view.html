@@ -1,0 +1,17 @@
+<div>
+  <div class="expanded-header">
+    <div class="app-create-task-btn">
+      <button class="create-task-btn" (click)="openCreateTaskModal()">
+        + Create Task
+      </button>
+    </div>
+  </div>
+  <div class="containers-grid">
+    @for (p of priorities; track p) {
+    <div [class.expanded]="isExpanded(p)" [ngClass]="p" [class.collapsed]="!isExpanded(p)">
+      <app-tasks-container [priority]="p" [state]="isExpanded(p) ? 'expanded' : 'shortened' "
+        [link]="!isExpanded(p) ? '/tasks/expanded/'+p : ''" />
+    </div>
+    }
+  </div>
+</div>

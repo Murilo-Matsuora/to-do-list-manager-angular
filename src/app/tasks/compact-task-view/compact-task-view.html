@@ -1,0 +1,12 @@
+<div class="app-create-task-btn">
+    <div class="expanded-header">
+        <button class="create-task-btn" (click)="openCreateTaskModal()">
+            + Create Task
+        </button>
+    </div>
+</div>
+<div class="app-containers">
+    <app-tasks-container priority="high" link="/tasks/expanded/high" />
+    <app-tasks-container priority="medium" link="/tasks/expanded/medium" />
+    <app-tasks-container priority="low" link="/tasks/expanded/low" />
+</div>

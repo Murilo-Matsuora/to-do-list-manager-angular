@@ -1,0 +1,146 @@
+:host {
+  display: block;
+}
+
+.task-item {
+  border-radius: 10px;
+  width: 100%;
+  min-height: 7rem;
+  height: auto;
+  padding: 2em;
+  display: block;
+  box-shadow: 0 0.4rem 0 rgba(18, 74, 107, 0.3);
+}
+
+.task-item.high {
+  background-color: #ff9b92;
+}
+
+.task-item.medium {
+  background-color: #F3E99F;
+}
+
+.task-item.low {
+  background-color: #bff1cd;
+}
+
+.task-item.completed .task-title {
+  text-decoration: line-through;
+}
+
+.task-content {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+}
+
+.task-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.task-title {
+  font-weight: 600;
+  color: #124a6b;
+  word-break: break-word;
+  font-size: 2rem;
+}
+
+.collapse-arrow {
+  width: 20px;
+  height: 20px;
+  cursor: pointer;
+}
+
+.collapse-arrow.expanded {
+  rotate: 0deg;
+}
+
+.collapse-arrow.collapsed {
+  rotate: 180deg;
+}
+
+.task-description {
+  overflow-wrap: break-word;
+  height: auto;
+  font-size: 1.5rem;
+  color: #124a6b;
+  margin-top: 0.3rem;
+}
+
+.task-meta {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  font-size: 1.1rem;
+  color: #124a6b;
+  margin-left: 0.2rem;
+  margin-bottom: 0.8rem;
+  font-style: italic;
+}
+
+.task-checkbox {
+  display: none;
+}
+
+.task-tag {
+  display: none;
+}
+
+.task-date {
+  display: inline;
+}
+
+.task-actions {
+  display: flex;
+  gap: 0.5rem;
+  margin-top: 1rem;
+  opacity: 0;
+  transition: opacity 0.3s ease-in-out;
+  justify-content: right;
+}
+
+.task-item:hover .task-actions {
+  opacity: 1;
+}
+
+.task-btn {
+  background: none;
+  border: 1px solid #124a6b;
+  cursor: pointer;
+  color: #124a6b;
+  padding: 0.25rem 0.75rem;
+  border-radius: 4px;
+  font-size: 0.85rem;
+  font-weight: 500;
+  transition: all 0.2s ease;
+}
+
+.task-btn:hover {
+  background-color: rgba(18, 74, 107, 0.1);
+}
+
+.task-btn.complete:hover {
+  border-color: #07c921;
+  color: #07c921;
+}
+
+.task-btn.delete:hover {
+  border-color: #ef4444;
+  color: #ef4444;
+}
+
+.task-btn.edit:hover {
+  border-color: #124a6b;
+}
+
+@media (max-width: 480px) {
+  .task-item {
+    padding: 1.5rem;
+  }
+
+  .task-meta {
+    font-size: 0.75rem;
+  }
+}

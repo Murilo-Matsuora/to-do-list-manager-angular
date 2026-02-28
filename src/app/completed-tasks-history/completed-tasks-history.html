@@ -1,0 +1,20 @@
+<div class="completed-container">
+  <header class="completed-header">
+    <h1>Completed Tasks</h1>
+    <a routerLink="/" class="back-btn">← Back to Tasks</a>
+  </header>
+
+  <div class="completed-list">
+    @if(completedTasks().length === 0) {
+      <p class="no-tasks">No completed tasks yet</p>
+    } @else {
+      <ul class="tasks-list">
+        @for (task of completedTasks(); track task.id) {
+          <li>
+            <app-task [task]="task" />
+          </li>
+        }
+      </ul>
+    }
+  </div>
+</div>

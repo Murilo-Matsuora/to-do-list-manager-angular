@@ -1,0 +1,143 @@
+:host {
+  display: block;
+  width: 100%;
+  min-width: 0;
+}
+
+.tasks-container {
+  border-radius: 10px;
+  min-height: 80vh; 
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  padding-bottom: 2rem;
+}
+
+.container-header {
+  border-top-left-radius: 10px;
+  border-top-right-radius: 10px;
+  height: 5rem;
+  width: 80%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 0;
+  margin-left: auto;
+  margin-right: auto;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.container-header:hover {
+  transform: scale(1.1);
+}
+
+.container-header h2 {
+  font-size: 1.5rem;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.1);
+}
+
+.container-header.high{
+  background-color: #FF6D60;
+  color: #7c1f16;
+}
+
+.container-header.medium {
+  background-color: #F7D060;
+  color: #ad662b;
+}
+
+.container-header.low {
+  background-color: #98D8AA;
+  color: #2c7240;
+}
+
+.container-header a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.tasks-cards {
+  width: 100%;
+  min-height: 70vh;
+  max-height: 70vh;
+  overflow-y: auto; 
+  overflow-x: hidden;
+  border-radius: 10px;
+  padding-top: 2rem;
+  padding-bottom: 3rem;
+  box-sizing: border-box;
+}
+
+.tasks-cards.high {
+  background-color: #FF6D60;
+}
+
+.tasks-cards.medium {
+  background-color: #F7D060;
+}
+
+.tasks-cards.low {
+  background-color: #98D8AA;
+}
+
+.tasks-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  width: 100%;
+  align-items: center;
+}
+
+.tasks-list li {
+  width: 80%;
+}
+
+@media (max-width: 1024px) {
+  .tasks-container.shortened {
+    min-height: 0;
+    padding-bottom: 0;
+  }
+
+  .tasks-container.shortened .container-header {
+    width: 100%;
+  }
+
+  .tasks-container.shortened .container-header {
+    border-radius: 10px;
+  }
+
+  .tasks-container.shortened .tasks-cards {
+    display: none;
+  }
+
+  .tasks-container.compacted .tasks-cards {
+    min-height: 0px;
+    max-height: 30vh;
+  }
+
+  .tasks-container {
+    min-height: 0px;
+  }
+
+}
+
+@media (max-width: 768px) {
+  .tasks-container {
+    min-height: auto;
+  }
+
+  .container-header {
+    width: 90%;
+  }
+
+  .container-header h2 {
+    font-size: 1.25rem;
+  }
+
+  .tasks-list li {
+    width: 85%;
+  }
+}

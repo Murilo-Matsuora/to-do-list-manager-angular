@@ -1,0 +1,41 @@
+.app-containers {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+    align-items: start;
+}
+
+.expanded-header {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 1.5rem;
+  gap: 1rem;
+}
+
+.create-task-btn {
+  outline: 5px solid #124a6b;
+  color: #124a6b;
+  font-weight: bold;
+  outline-offset: 2px;
+  width: 80vh;
+  height: 4rem;
+  padding: 0.75rem 1.5rem;
+  margin-bottom: 3rem;
+  border: none;
+  background-color: white;
+  border-radius: 5px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.create-task-btn:hover {
+  background-color: rgba(18, 74, 107, 0.1);
+}
+
+@media (max-width: 1024px) {
+  .app-containers {
+    grid-template-columns: 1fr;
+  }
+}

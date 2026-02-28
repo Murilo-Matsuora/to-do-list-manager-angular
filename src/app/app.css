@@ -1,0 +1,102 @@
+/* App Component Styles */
+:host {
+  display: block;
+  min-height: 100vh;
+  background-color: #c3fdfa;
+  padding: 2rem;
+}
+
+.app-container {
+  max-width: 80%;
+  margin: 0 auto;
+}
+
+.app-header {
+  text-align: center;
+  margin-bottom: 3rem;
+  border-bottom: 2px solid rgba(18, 74, 107, 0.5);
+  padding-bottom: 2rem;
+}
+
+.app-header h1 {
+  font-size: 3rem;
+  color: #124a6b;
+  margin-bottom: 0.5rem;
+}
+
+.app-header p {
+  font-size: 1.5rem;
+  color: #124a6b;
+}
+
+.app-content {
+  display: grid;
+  grid-template-rows: auto;
+  gap: 1.5rem;
+  align-items: center;
+}
+
+.app-create-task-btn {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 2rem;
+}
+
+.create-task-btn {
+  outline: 5px solid #124a6b;
+  color: #124a6b;
+  font-weight: bold;
+  outline-offset: 2px;
+  height: 5rem;
+  width: 70%;
+  border: none;
+  background-color: rgba(255, 255, 255, 0);
+  border-radius: 5px;
+  font-size: 1.rem;
+  cursor: pointer;
+  transition: all 0.3s ease-in-out;
+}
+
+.create-task-btn:hover {
+  background-color: rgba(18, 74, 107, 0.1);
+  transform: scale(1.02);
+}
+
+.create-task-btn:active {
+  transform: scale(0.98);
+}
+
+.completed-link {
+  display: inline-block;
+  margin-top: 1rem;
+  padding: 0.5rem 1rem;
+  background-color: #124a6b;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+  transition: all 0.3s ease;
+}
+
+.completed-link:hover {
+  background-color: #25668b;
+}
+
+/* @media (max-width: 1024px) {
+  .app-content {
+    grid-template-columns: repeat(2, 1fr);
+  }
+} */
+
+@media (max-width: 1024px) {
+  :host {
+    padding: 1rem;
+  }
+
+  .app-header h1 {
+    font-size: 2rem;
+  }
+
+  .app-content {
+    grid-template-columns: 1fr;
+  }
+}

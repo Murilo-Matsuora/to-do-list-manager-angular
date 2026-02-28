@@ -1,0 +1,83 @@
+:host {
+  display: block;
+  min-height: 100vh;
+  background-color: #c3fdfa;
+  padding: 2rem;
+}
+
+.completed-container {
+  max-width: 80%;
+  margin: 0 auto;
+}
+
+.completed-header {
+  text-align: center;
+  margin-bottom: 3rem;
+  border-bottom: 2px solid rgba(18, 74, 107, 0.5);
+  padding-bottom: 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.completed-header h1 {
+  font-size: 3rem;
+  color: #124a6b;
+  margin: 0;
+  flex: 1;
+}
+
+.back-btn {
+  padding: 0.75rem 1.5rem;
+  background-color: #124a6b;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+  transition: all 0.3s ease;
+}
+
+.back-btn:hover {
+  background-color: #0f3a52;
+}
+
+.completed-list {
+  min-height: 50vh;
+}
+
+.no-tasks {
+  text-align: center;
+  color: #124a6b;
+  font-size: 1.2rem;
+  padding: 3rem;
+  font-style: italic;
+}
+
+.tasks-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+.tasks-list li {
+  margin: 0 auto;
+  width: 80%;
+}
+
+@media (max-width: 768px) {
+  .completed-header {
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  .completed-header h1 {
+    font-size: 2rem;
+  }
+
+  .tasks-list li {
+    width: 85%;
+  }
+}

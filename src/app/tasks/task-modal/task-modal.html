@@ -1,0 +1,43 @@
+@if(taskModalService.isOpen()){
+    <div class="modal-overlay" (click)="closeModal()">
+        <div class="modal-content" (click)="$event.stopPropagation()">
+            <div class="modal-header">
+                <h2>{{ taskModalService.mode() === 'create' ? 'Create New Task' : 'Edit Task' }}</h2>
+                <button class="close-btn" (click)="closeModal()">✕</button>
+            </div>
+    
+            <form [formGroup]="taskForm" (ngSubmit)="onSubmit()">
+                <div class="form-group">
+                    <label>Title</label>
+                    <input type="text" formControlName="title" placeholder="Task title" required />
+                </div>
+    
+                <div class="form-group">
+                    <label>Description</label>
+                    <textarea formControlName="description" placeholder="Task description"></textarea>
+                </div>
+    
+                <div class="form-group">
+                    <label>Priority</label>
+                    <select formControlName="priority">
+                        <option value="low">Low</option>
+                        <option value="medium">Medium</option>
+                        <option value="high">High</option>
+                    </select>
+                </div>
+    
+                <div class="form-group">
+                    <label>Due Date</label>
+                    <input type="date" formControlName="dueDate" />
+                </div>
+    
+                <div class="form-actions">
+                    <button type="button" class="btn-cancel" (click)="closeModal()">Cancel</button>
+                    <button type="submit" class="btn-submit">
+                        {{ taskModalService.mode() === 'create' ? 'Create Task' : 'Update Task' }}
+                    </button>
+                </div>
+            </form>
+        </div>
+    </div>
+}

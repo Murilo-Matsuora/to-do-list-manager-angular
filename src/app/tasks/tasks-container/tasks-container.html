@@ -1,0 +1,17 @@
+<div class="tasks-container" [ngClass]="state()">
+  <div class="container-header" [ngClass]="priority()" (click)="goToLink()">
+    <h2>{{ priority() | titlecase }}</h2>
+  </div>
+  <div class="tasks-cards" [ngClass]="priority()">
+    @if( state() == 'compacted' || state() == 'expanded' ){
+    <ul class="tasks-list">
+      @for (task of tasks(); track task.id) {
+      <li>
+        <app-task [task]="task" />
+      </li>
+      }
+    </ul>
+    }
+
+  </div>
+</div>
